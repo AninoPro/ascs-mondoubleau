@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ASCS Mondoubleau — Boulangerie, pâtisserie et restauration rapide maison. Pain, viennoiseries, burgers, pizzas et grillades au 14 rue Gheerbrant.">
+  <meta name="theme-color" content="#1d1b19">
+  <meta property="og:title" content="ASCS — Boulangerie & Restauration rapide | Mondoubleau">
+  <meta property="og:description" content="Produits frais, fait maison : boulangerie, pâtisserie, burgers, pizzas et plats grillés. Sur place ou à emporter.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="assets/img/ascs-cover.jpg">
+  <title>ASCS — Boulangerie & Restauration rapide | Mondoubleau</title>
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "ASCS",
+    "description": "Boulangerie, pâtisserie et restauration rapide à Mondoubleau",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14 rue Gheerbrant",
+      "addressLocality": "Mondoubleau",
+      "postalCode": "41170",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33621853187",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "11:30",
+      "closes": "15:00"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "bestRating": "5",
+      "reviewCount": "22"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="ASCS — Accueil">
+        <img src="assets/logo.png" alt="ASCS Restauration rapide" width="52" height="59">
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#a-propos">À propos</a>
+        <a href="#specialites">Spécialités</a>
+        <a href="#carte">La carte</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+33621853187" class="btn btn--gold">Appeler</a>
+      <button type="button" class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Menu mobile">
+    <a href="#a-propos">À propos</a>
+    <a href="#specialites">Spécialités</a>
+    <a href="#carte">La carte</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#avis">Avis</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+33621853187" class="btn btn--gold">06 21 85 31 87</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/ascs-cover.jpg" alt="" width="900" height="1200" fetchpriority="high">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <svg class="waves waves--br" viewBox="0 0 180 120" aria-hidden="true">
+        <path d="M0 80 Q30 40 60 80 T120 80 T180 80" fill="none" stroke="#c9a24a" stroke-width="4"/>
+        <path d="M0 95 Q30 55 60 95 T120 95 T180 95" fill="none" stroke="#c9a24a" stroke-width="3" opacity="0.7"/>
+        <path d="M0 110 Q30 70 60 110 T120 110 T180 110" fill="none" stroke="#c9a24a" stroke-width="2" opacity="0.5"/>
+      </svg>
+      <div class="container hero__content">
+        <img src="assets/logo.png" alt="ASCS Restauration rapide" class="hero__logo" width="286" height="326">
+        <p class="hero__tagline">Boulangerie · Pâtisserie · Restauration rapide</p>
+        <h1>Fait maison à Mondoubleau</h1>
+        <p class="hero__subtitle">
+          Pain frais, viennoiseries, pâtisseries et une carte de restauration rapide généreuse :
+          burgers, pizzas, grillades et desserts — sur place ou à emporter.
+        </p>
+        <div class="hero__cta">
+          <a href="#carte" class="btn btn--gold">Voir la carte</a>
+          <a href="tel:+33621853187" class="btn btn--outline">Nous appeler</a>
+        </div>
+        <div class="hero__badges">
+          <div class="badge">
+            <span>📍</span>
+            <span><strong>14 rue Gheerbrant</strong> · 41170 Mondoubleau</span>
+          </div>
+          <div class="badge">
+            <span>🕐</span>
+            <span><strong>Lun – Dim</strong> · 11h30–15h · 18h–20h30</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="a-propos">
+      <div class="container">
+        <p class="section__label">Notre maison</p>
+        <h2>À propos</h2>
+        <div class="about-grid">
+          <div class="about-grid__img">
+            <img src="assets/img/a-propos.jpg" alt="Douceurs maison chez ASCS" width="1299" height="757" loading="lazy">
+          </div>
+          <div class="about-grid__text">
+            <p>
+              <strong style="color: var(--cream)">ASCS</strong> est une maison artisanale au cœur de Mondoubleau,
+              où boulangerie-pâtisserie et restauration rapide se rencontrent sous le même toit.
+            </p>
+            <p>
+              Ouverte en 2025, l’enseigne propose du pain et des viennoiseries fraîches chaque jour,
+              une pâtisserie maison, et une carte de restauration rapide soignée : entrecôtes, burgers,
+              pizzas au feu et desserts gourmands.
+            </p>
+            <p>
+              Tout est préparé sur place avec des produits de qualité, à savourer sur place ou à emporter.
+              Bienvenue chez nous — l’adresse gourmande de Mondoubleau.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--panel" id="specialites">
+      <div class="container">
+        <p class="section__label">Nos univers</p>
+        <h2>Spécialités</h2>
+        <p class="section__intro">
+          De la boulangerie du matin au repas du midi et du soir, découvrez nos deux savoir-faire.
+        </p>
+        <div class="specialties">
+          <article class="specialty-card">
+            <img src="assets/img/ascs-gateaux.webp" alt="Gâteaux et pâtisseries maison" width="720" height="960" loading="lazy">
+            <div class="specialty-card__overlay">
+              <h3>Boulangerie & Pâtisserie</h3>
+              <p>Pain, viennoiseries, pâtisseries et douceurs maison — le goût du frais, chaque jour.</p>
+            </div>
+          </article>
+          <article class="specialty-card">
+            <img src="assets/img/burger.jpg" alt="Burger et restauration rapide" width="1200" height="997" loading="lazy">
+            <div class="specialty-card__overlay">
+              <h3>Restauration rapide</h3>
+              <p>Burgers, pizzas, grillades, fish & chips et formules — généreux et faits maison.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="carte">
+      <div class="container">
+        <p class="section__label">Notre carte</p>
+        <h2>La carte</h2>
+        <p class="section__intro">
+          Des entrées aux desserts, en passant par nos plats, pizzas et boissons — prix tels qu’affichés en boutique.
+        </p>
+
+        <div id="menu-lists" role="tablist" aria-label="Catégories de la carte">
+          <div class="menu-tabs">
+            <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-tab="entrees" id="tab-entrees">Entrées</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="plats" id="tab-plats">Plats</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="pizzas" id="tab-pizzas">Pizzas</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="desserts" id="tab-desserts">Desserts</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="menus" id="tab-menus">Menus</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="boissons-froides" id="tab-boissons-froides">Boissons</button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="boissons-chaudes" id="tab-boissons-chaudes">Chaudes</button>
+          </div>
+
+          <div id="panel-entrees" class="menu-panel is-active" role="tabpanel" aria-labelledby="tab-entrees">
+            <ul class="menu-list" id="list-entrees"></ul>
+          </div>
+          <div id="panel-plats" class="menu-panel" role="tabpanel" aria-labelledby="tab-plats" hidden>
+            <ul class="menu-list" id="list-plats"></ul>
+          </div>
+          <div id="panel-pizzas" class="menu-panel" role="tabpanel" aria-labelledby="tab-pizzas" hidden>
+            <ul class="menu-list" id="list-pizzas"></ul>
+          </div>
+          <div id="panel-desserts" class="menu-panel" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+            <ul class="menu-list" id="list-desserts"></ul>
+          </div>
+          <div id="panel-menus" class="menu-panel" role="tabpanel" aria-labelledby="tab-menus" hidden>
+            <div id="list-menus"></div>
+          </div>
+          <div id="panel-boissons-froides" class="menu-panel" role="tabpanel" aria-labelledby="tab-boissons-froides" hidden>
+            <ul class="menu-list" id="list-boissons-froides"></ul>
+          </div>
+          <div id="panel-boissons-chaudes" class="menu-panel" role="tabpanel" aria-labelledby="tab-boissons-chaudes" hidden>
+            <ul class="menu-list" id="list-boissons-chaudes"></ul>
+          </div>
+        </div>
+
+        <div class="menu-preview">
+          <figure>
+            <img src="assets/img/menu-plats.webp" alt="Menu plats, entrées et pizzas ASCS" width="1360" height="961" loading="lazy">
+            <figcaption>Carte — plats & pizzas</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/menu-boissons.webp" alt="Menu boissons, desserts et formules ASCS" width="1360" height="961" loading="lazy">
+            <figcaption>Carte — boissons & desserts</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--panel" id="galerie">
+      <div class="container">
+        <p class="section__label">En images</p>
+        <h2>Galerie</h2>
+        <p class="section__intro">Quelques instants de notre quotidien et de nos créations.</p>
+        <div class="gallery" role="list">
+          <figure class="gallery__cell gallery__cell--hero" role="listitem">
+            <img src="assets/img/ascs-cover.jpg" alt="Pâtisseries ASCS" width="900" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell gallery__cell--tall" role="listitem">
+            <img src="assets/img/ascs-photo-4.jpg" alt="Gâteaux fraise et framboise" width="900" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell" role="listitem">
+            <img src="assets/img/ascs-photo-2.jpg" alt="Tartelettes aux fruits" width="900" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell" role="listitem">
+            <img src="assets/img/ascs-gateaux.webp" alt="Gâteaux maison" width="765" height="1020" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell gallery__cell--tall" role="listitem">
+            <img src="assets/img/ascs-photo-1.jpg" alt="Dessert maison" width="900" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell" role="listitem">
+            <img src="assets/img/ascs-tartelettes.webp" alt="Tartelettes" width="765" height="1020" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell gallery__cell--wide" role="listitem">
+            <img src="assets/img/ascs-photo-3.jpg" alt="Création pâtissière" width="1200" height="900" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell" role="listitem">
+            <img src="assets/img/ascs-tartes.webp" alt="Tartes aux fruits" width="765" height="1020" loading="lazy" decoding="async">
+          </figure>
+          <figure class="gallery__cell" role="listitem">
+            <img src="assets/img/ascs-tiramisu.webp" alt="Tiramisu" width="765" height="1020" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avis" aria-labelledby="avis-heading">
+      <div class="container">
+        <p class="section__label">Avis Google</p>
+        <h2 id="avis-heading">Ils nous font confiance</h2>
+        <p class="section__intro">
+          Ce que nos clients disent de leur passage chez ASCS — avis publics Google Maps.
+        </p>
+
+        <div class="reviews-summary">
+          <div class="reviews-score">
+            <p class="reviews-score__value" aria-hidden="true">5,0</p>
+            <div class="reviews-stars" role="img" aria-label="Note moyenne : 5 sur 5">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="reviews-score__meta">
+              <span class="visually-hidden">Note moyenne 5 sur 5 — </span>22 avis sur Google
+            </p>
+          </div>
+          <a
+            href="https://www.google.com/maps/place/?q=place_id:ChIJKyhT15oP40cRj_efx5lyM0I"
+            class="btn btn--outline reviews-summary__cta"
+            target="_blank"
+            rel="noopener noreferrer">
+            Voir tous les avis sur Google
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">isabelle pecnard</p>
+              <time class="review-card__date" datetime="2025-11">il y a 6 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Je recommande vivement l’entrecôte super bonne et assiette très copieuse. Les desserts un vrai régal.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Segolene Guinebert</p>
+              <time class="review-card__date" datetime="2025-11">il y a 6 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Un accueil chaleureux et des très bons plats. Une super nouvelle adresse sur Mondoubleau.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Catherine Rua dafonte</p>
+              <time class="review-card__date" datetime="2025-11">il y a 6 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Pain excellent, gâteaux excellent. Accueil parfait, lieu très propre. Bienvenue à Mondoubleau.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Drobette</p>
+              <time class="review-card__date" datetime="2025-12">il y a 5 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Très bon burger, bon rapport qualité prix, satisfait. Excellentes frites maison.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Charles H.</p>
+              <time class="review-card__date" datetime="2026-01">il y a 4 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Commerce super sympathique avec des horaires très larges, bravo aux patrons.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Antoine Redaud</p>
+              <time class="review-card__date" datetime="2026-02">il y a 3 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>Super endroit agréable où on mange très bien, je recommande.</p>
+            </blockquote>
+          </article>
+
+          <article class="review-card">
+            <header class="review-card__header">
+              <div class="review-card__stars" role="img" aria-label="5 sur 5">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-card__author">Adrien Loiseau</p>
+              <time class="review-card__date" datetime="2026-03">il y a 2 mois</time>
+            </header>
+            <blockquote class="review-card__text">
+              <p>La nourriture est délicieuse et le personnel très gentil !</p>
+            </blockquote>
+          </article>
+        </div>
+
+        <p class="reviews-source">
+          Source : avis publics
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJKyhT15oP40cRj_efx5lyM0I" target="_blank" rel="noopener noreferrer">Google Maps</a>
+          — ASCS Boulangerie, Pâtisserie &amp; Restauration Rapide.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section__label">Nous trouver</p>
+        <h2>Infos pratiques</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Coordonnées</h3>
+            <dl>
+              <dt>Adresse</dt>
+              <dd>14 rue Gheerbrant<br>41170 Mondoubleau</dd>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+33621853187">06 21 85 31 87</a></dd>
+              <dd><a href="tel:+33218519813">02 18 51 98 13</a></dd>
+              <dt>Horaires</dt>
+              <dd class="hours-block">
+                <span><strong>Lundi au dimanche</strong></span>
+                <span>11h30 – 15h00</span>
+                <span>18h00 – 20h30</span>
+              </dd>
+            </dl>
+            <p style="margin-top: 1.5rem;">
+              <a href="https://www.google.com/maps/search/?api=1&query=14+Rue+Gheerbrant+41170+Mondoubleau" class="btn btn--gold" target="_blank" rel="noopener noreferrer">Itinéraire Google Maps</a>
+            </p>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              title="Carte — ASCS, 14 rue Gheerbrant, Mondoubleau"
+              src="https://maps.google.com/maps?q=14+Rue+Gheerbrant,+41170+Mondoubleau,+France&hl=fr&z=17&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>ASCS</strong> — Boulangerie · Pâtisserie · Restauration rapide</p>
+      <p>14 rue Gheerbrant, 41170 Mondoubleau · <a href="tel:+33621853187">06 21 85 31 87</a></p>
+      <p>© 2026 ASCS. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
